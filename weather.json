@@ -5,9 +5,9 @@
     "source": "GEUS THREDDS",
     "source_url": "https://thredds.geus.dk/thredds/fileServer/aws/l3sites/csv/hour/SER_B_hour.csv"
   },
-  "generated_at": "2026-11-28T18:50:59.387094+00:00",
+  "generated_at": "2026-11-29T00:28:26.097485+00:00",
   "latest": {
-    "time": "2026-11-28T16:00:00+00:00",
+    "time": "2026-11-28T22:00:00+00:00",
     "temperature": null,
     "humidity": null,
     "wind_speed": null,
@@ -22,66 +22,6 @@
     "battery_voltage": 13.18
   },
   "history": [
-    {
-      "time": "2026-11-21T17:00:00+00:00",
-      "temperature": 2.583,
-      "humidity": 78.57,
-      "wind_speed": null,
-      "pressure": 1000.0,
-      "shortwave_down": 0.0,
-      "surface_temperature": 0.6464,
-      "snow_height": null
-    },
-    {
-      "time": "2026-11-21T18:00:00+00:00",
-      "temperature": 2.117,
-      "humidity": 84.8,
-      "wind_speed": 5.28,
-      "pressure": 1001.0,
-      "shortwave_down": 0.0,
-      "surface_temperature": 0.6807,
-      "snow_height": null
-    },
-    {
-      "time": "2026-11-21T19:00:00+00:00",
-      "temperature": 2.167,
-      "humidity": 84.0,
-      "wind_speed": 6.594,
-      "pressure": 1000.0,
-      "shortwave_down": 0.0,
-      "surface_temperature": 0.7146,
-      "snow_height": null
-    },
-    {
-      "time": "2026-11-21T20:00:00+00:00",
-      "temperature": 2.067,
-      "humidity": 84.2,
-      "wind_speed": 5.758,
-      "pressure": 1000.0,
-      "shortwave_down": 0.0,
-      "surface_temperature": 0.6572,
-      "snow_height": null
-    },
-    {
-      "time": "2026-11-21T21:00:00+00:00",
-      "temperature": 1.9,
-      "humidity": 84.9,
-      "wind_speed": 6.073,
-      "pressure": 1000.0,
-      "shortwave_down": 0.0,
-      "surface_temperature": 0.649,
-      "snow_height": null
-    },
-    {
-      "time": "2026-11-21T22:00:00+00:00",
-      "temperature": 1.7,
-      "humidity": 86.6,
-      "wind_speed": 6.262,
-      "pressure": 1000.0,
-      "shortwave_down": 0.0,
-      "surface_temperature": 0.5946,
-      "snow_height": null
-    },
     {
       "time": "2026-11-21T23:00:00+00:00",
       "temperature": 1.35,
@@ -1694,6 +1634,66 @@
     },
     {
       "time": "2026-11-28T16:00:00+00:00",
+      "temperature": 2.033,
+      "humidity": 79.52,
+      "wind_speed": 3.647,
+      "pressure": 988.0,
+      "shortwave_down": null,
+      "surface_temperature": 0.6007,
+      "snow_height": null
+    },
+    {
+      "time": "2026-11-28T17:00:00+00:00",
+      "temperature": 1.617,
+      "humidity": 82.9,
+      "wind_speed": 5.31,
+      "pressure": 988.0,
+      "shortwave_down": 0.0,
+      "surface_temperature": 0.5124,
+      "snow_height": null
+    },
+    {
+      "time": "2026-11-28T18:00:00+00:00",
+      "temperature": 1.383,
+      "humidity": 86.2,
+      "wind_speed": 5.146,
+      "pressure": 988.0,
+      "shortwave_down": 0.0,
+      "surface_temperature": 0.4604,
+      "snow_height": null
+    },
+    {
+      "time": "2026-11-28T19:00:00+00:00",
+      "temperature": 1.367,
+      "humidity": 85.7,
+      "wind_speed": 5.906,
+      "pressure": 988.0,
+      "shortwave_down": 0.0,
+      "surface_temperature": 0.4061,
+      "snow_height": null
+    },
+    {
+      "time": "2026-11-28T20:00:00+00:00",
+      "temperature": 1.45,
+      "humidity": 84.5,
+      "wind_speed": 5.827,
+      "pressure": 988.0,
+      "shortwave_down": 0.0,
+      "surface_temperature": 0.4404,
+      "snow_height": null
+    },
+    {
+      "time": "2026-11-28T21:00:00+00:00",
+      "temperature": 1.4,
+      "humidity": 83.1,
+      "wind_speed": 3.416,
+      "pressure": 988.0,
+      "shortwave_down": 0.0,
+      "surface_temperature": 0.4627,
+      "snow_height": null
+    },
+    {
+      "time": "2026-11-28T22:00:00+00:00",
       "temperature": null,
       "humidity": null,
       "wind_speed": null,
